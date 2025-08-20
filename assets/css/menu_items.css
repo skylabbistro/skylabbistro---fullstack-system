@@ -1,0 +1,214 @@
+/* Styles for menu_items.php (moved from <style> tag) */
+.menu-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(3, 115, 63, 0.07);
+    margin-top: 18px;
+    padding: 0 0 24px 0;
+    overflow-x: auto;
+}
+
+.menu-card .card-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #035931;
+    padding: 24px 24px 0 24px;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 0 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9fafb;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 14px 12px;
+    text-align: left;
+}
+
+.menu-thumb {
+    width: 56px;
+    height: 56px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e6e6e6;
+    background: #fff;
+}
+
+.menu-thumb.placeholder {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 8px;
+    border: 1px dashed #cbd5e1;
+    color: #94a3b8;
+    background: #ffffff;
+}
+
+.menu-table th {
+    background: #F2BF27;
+    color: #035931;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-bottom: 2px solid #D2D9D8;
+}
+
+.menu-table tr {
+    transition: background 0.18s;
+}
+
+.menu-table tr:hover {
+    background: #f2f7f5;
+}
+
+.menu-table td {
+    font-size: 1rem;
+    color: #222;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.menu-table td .menu-btn {
+    margin-right: 6px;
+}
+
+.menu-table .text-center {
+    text-align: center;
+    color: #888;
+}
+
+.menu-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #03733F;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 0.98rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+    box-shadow: 0 2px 8px rgba(3, 115, 63, 0.07);
+}
+
+.menu-btn ion-icon {
+    font-size: 1.1em;
+}
+
+.menu-btn:hover {
+    background: #F28F16;
+    color: #fff;
+}
+
+.menu-btn.btn-danger {
+    background: linear-gradient(135deg, #dc2626, #ef4444);
+}
+
+.menu-btn.btn-danger:hover {
+    background: linear-gradient(135deg, #790a0a, #ec0404);
+}
+
+.add-menu-btn {
+    margin-top: 20px;
+    background: #F2BF27;
+    color: #035931;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: 10px 28px;
+    font-size: 1.05rem;
+    box-shadow: 0 2px 8px rgba(242, 191, 39, 0.09);
+    transition: background 0.18s, color 0.18s;
+}
+
+.add-menu-btn:hover {
+    background: #F28F16;
+    color: #fff;
+}
+
+.menu-table-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+.php-message.success {
+    background: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin: 18px auto 0 auto;
+    width: fit-content;
+    font-weight: 500;
+    font-size: 1.08em;
+    box-shadow: 0 2px 8px rgba(3, 115, 63, 0.07);
+}
+
+.php-message.error {
+    background: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+    padding: 12px 24px;
+    border-radius: 8px;
+    margin: 18px auto 0 auto;
+    width: fit-content;
+    font-weight: 500;
+    font-size: 1.08em;
+    box-shadow: 0 2px 8px rgba(220, 53, 69, 0.07);
+}
+
+@media (max-width: 700px) {
+
+    .menu-card,
+    .dashboard-content {
+        padding: 0 2vw;
+    }
+
+    .menu-table th,
+    .menu-table td {
+        padding: 10px 6px;
+        font-size: 0.97rem;
+    }
+
+    .menu-card .card-title {
+        font-size: 1.1rem;
+        padding: 18px 8px 0 8px;
+    }
+
+    .menu-table-wrapper {
+        padding-left: 4vw;
+        padding-right: 4vw;
+    }
+}
+
+/* Modal overlay hidden by default */
+.modal {
+	display: none;
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background: rgba(0, 0, 0, 0.4);
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+
+.modal .modal-content {
+	background: #ffffff;
+	border-radius: 12px;
+	padding: 20px;
+	width: 100%;
+	max-width: 520px;
+	box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+	position: relative;
+}

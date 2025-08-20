@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/webp" href="assets/logo.webp" />
+    <title>Our Products | SKYLAB BISTRO</title>
+    <link rel="stylesheet" href="./assets/css/products.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"
+    ></script>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brandgreen: "#03733f",
+              branddark: "#035931",
+              brandaccent: "#f2bf27",
+              brandorange: "#f28f16",
+              brandgray: "#d2d9d8",
+            },
+            fontFamily: {
+              poppins: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-poppins bg-gray-50 text-gray-900">
+    <!-- Hero Section -->
+    <section
+      class="hero-section bg-gradient-to-br from-brandgreen to-branddark p-6 md:p-16 rounded-2xl m-6 shadow-2xl relative overflow-hidden"
+    >
+      <div
+        class="hero-content max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center relative z-10"
+      >
+        <div class="hero-text fade-in-up">
+          <h1
+            class="text-4xl md:text-5xl font-bold text-white mb-4 leading-tight"
+          >
+            Our Delicious Menu
+          </h1>
+          <p class="text-lg text-brandgray mb-8 opacity-90">
+            Discover carefully crafted dishes made with the finest ingredients,
+            designed to create unforgettable dining experiences.
+          </p>
+          <div class="hero-stats grid grid-cols-3 gap-6 mt-8">
+            <div
+              class="stat-item text-center p-4 bg-white/10 rounded-xl backdrop-blur border border-white/20 cursor-pointer"
+            >
+              <span
+                class="stat-number text-2xl font-bold text-brandaccent block"
+                >50+</span
+              >
+              <span
+                class="stat-label text-xs text-brandgray uppercase tracking-wide"
+                >Menu Items</span
+              >
+            </div>
+            <div
+              class="stat-item text-center p-4 bg-white/10 rounded-xl backdrop-blur border border-white/20 cursor-pointer"
+            >
+              <span
+                class="stat-number text-2xl font-bold text-brandaccent block"
+                >4.9</span
+              >
+              <span
+                class="stat-label text-xs text-brandgray uppercase tracking-wide"
+                >Rating</span
+              >
+            </div>
+            <div
+              class="stat-item text-center p-4 bg-white/10 rounded-xl backdrop-blur border border-white/20 cursor-pointer"
+            >
+              <span
+                class="stat-number text-2xl font-bold text-brandaccent block"
+                >Fresh</span
+              >
+              <span
+                class="stat-label text-xs text-brandgray uppercase tracking-wide"
+                >Daily</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="hero-image fade-in-up delay-150">
+          <div
+            class="hero-image-container relative h-[400px] rounded-2xl overflow-hidden shadow-2xl transform-gpu hover:scale-105 transition-transform duration-500"
+            style="transform: perspective(1000px) rotateY(-5deg)"
+          >
+            <img
+              src="./assets/images/best seller.png"
+              alt="COSCA Restaurant Featured Dish"
+              onerror="this.src='./assets/images/brokenImage.png'"
+              class="w-full h-full object-cover transition-transform duration-500"
+            />
+            <div
+              class="image-overlay absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/70 to-transparent p-8 text-white"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Browse Categories -->
+    <section class="browse-section max-w-6xl mx-auto py-8 px-4">
+      <div class="browse-header text-center mb-12">
+        <h3
+          class="text-3xl md:text-4xl font-bold mb-4"
+          style="color: #f8faf9;"
+        >
+          Browse by Category
+        </h3>
+        <p
+          class="text-base md:text-lg text-gray-200 max-w-xl mx-auto"
+          style="color: #f3efef"
+        >
+          Explore our diverse menu collections, each carefully curated to
+          satisfy your cravings and dietary preferences.
+        </p>
+      </div>
+      <div
+        class="category-grid grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 mb-12"
+      >
+        <div
+          class="category-card bg-white rounded-2xl p-8 text-center shadow-lg border border-gray-100 transition-all duration-300 opacity-0 fade-in-up"
+        >
+          <div class="category-icon text-4xl text-brandorange mb-4">
+            <ion-icon name="restaurant-outline"></ion-icon>
+          </div>
+          <h3 class="text-xl font-semibold text-brandgreen mb-2">
+            Main Courses
+          </h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Hearty and satisfying dishes that make the perfect centerpiece for
+            your meal
+          </p>
+        </div>
+        <div
+          class="category-card bg-white rounded-2xl p-8 text-center shadow-lg border border-gray-100 transition-all duration-300 opacity-0 fade-in-up"
+        >
+          <div class="category-icon text-4xl text-brandorange mb-4">
+            <ion-icon name="fast-food-outline"></ion-icon>
+          </div>
+          <h3 class="text-xl font-semibold text-brandgreen mb-2">Appetizers</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Start your dining experience with our selection of flavorful
+            starters and small plates
+          </p>
+        </div>
+        <div
+          class="category-card bg-white rounded-2xl p-8 text-center shadow-lg border border-gray-100 transition-all duration-300 opacity-0 fade-in-up"
+        >
+          <div class="category-icon text-4xl text-brandorange mb-4">
+            <ion-icon name="cafe-outline"></ion-icon>
+          </div>
+          <h3 class="text-xl font-semibold text-brandgreen mb-2">Beverages</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            Refresh yourself with our variety of drinks, from artisanal
+            cocktails to fresh juices
+          </p>
+        </div>
+        <div
+          class="category-card bg-white rounded-2xl p-8 text-center shadow-lg border border-gray-100 transition-all duration-300 opacity-0 fade-in-up"
+        >
+          <div class="category-icon text-4xl text-brandorange mb-4">
+            <ion-icon name="ice-cream-outline"></ion-icon>
+          </div>
+          <h3 class="text-xl font-semibold text-brandgreen mb-2">Desserts</h3>
+          <p class="text-gray-600 text-sm leading-relaxed">
+            End your meal on a sweet note with our decadent desserts and treats
+          </p>
+        </div>
+      </div>
+      <!-- <div class="cta-section text-center py-8">
+        <a
+          href="#menu"
+          class="cta-btn bg-brandgreen text-white font-semibold rounded-full px-10 py-4 text-lg shadow-lg transition-all duration-300 relative overflow-hidden inline-block hover:bg-brandorange hover:-translate-y-1 hover:shadow-2xl"
+          >View Full Menu</a
+        >
+      </div> -->
+    </section>
+    <!-- Product Showcase (REPLACED) -->
+    <div
+      class="products-page-container flex flex-col md:flex-row gap-8 max-w-6xl mx-auto py-8 px-4"
+    >
+      <!-- Sidebar: Browse by Category -->
+      <aside class="category-sidebar w-full md:w-1/4 mb-6 md:mb-0">
+        <h2 class="text-xl font-bold mb-4 brand-green">Browse by Category</h2>
+        <ul id="categoryList" class="space-y-2">
+          <!-- Categories will be loaded here -->
+        </ul>
+      </aside>
+      <!-- Products Grid -->
+      <div class="sticky-products-wrapper w-full md:w-3/4">
+        <section class="products-list w-full">
+          <div id="categoryHeader" class="mb-6 hidden">
+            <h2 class="text-2xl font-bold text-brandgreen mb-2" id="categoryTitle"></h2>
+            <p class="text-gray-600" id="categoryDescription"></p>
+          </div>
+          <div class="grid grid-cols-1 gap-6" id="productsGrid">
+            <!-- Product cards will be rendered here -->
+          </div>
+          <!-- Pagination -->
+          <nav
+            class="pagination flex justify-center items-center mt-8 gap-2"
+            id="pagination"
+          >
+            <!-- Pagination buttons will be rendered here -->
+          </nav>
+        </section>
+      </div>
+    </div>
+    <!-- Modal and Backdrop -->
+    <div
+      class="modal-backdrop fixed inset-0 bg-black/50 z-[1000] hidden backdrop-blur"
+    ></div>
+    <div
+      class="modal fixed top-1/2 left-1/2 bg-white text-brandgreen rounded-2xl shadow-2xl p-10 z-[1001] min-w-[400px] max-w-[90vw] hidden flex-col items-center font-poppins"
+      style="transform: translate(-50%, -50%)"
+    >
+      <div class="modal-message mb-8 text-lg text-center leading-relaxed">
+        <i
+          class="fa-solid fa-triangle-exclamation"
+          style="color: #f28f16; font-size: 3rem; margin-bottom: 1rem"
+        ></i
+        ><br />
+        <strong style="color: #f28f16; font-size: 1.25rem"
+          >Login Required</strong
+        ><br /><br />
+        You need to be logged in to add items to your cart.<br />Would you like
+        to log in now?
+      </div>
+      <div class="modal-btns flex gap-4 justify-center">
+        <button
+          class="modal-btn modal-btn-yes bg-brandorange text-white px-8 py-3 rounded-full font-semibold text-base min-w-[100px] transition-all duration-300 hover:bg-brandgreen hover:-translate-y-0.5"
+        >
+          Yes, Log In
+        </button>
+        <button
+          class="modal-btn modal-btn-no bg-gray-200 text-gray-700 px-8 py-3 rounded-full font-semibold text-base min-w-[100px] transition-all duration-300 hover:bg-gray-300 hover:-translate-y-0.5"
+        >
+          Not Now
+        </button>
+      </div>
+    </div>
+    <script src="./assets/js/shared-components.js"></script>
+    <script src="./assets/js/products-function.js"></script>
+  </body>
+</html>

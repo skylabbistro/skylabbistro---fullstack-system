@@ -1,0 +1,642 @@
+      body {
+          font-family: "Poppins", sans-serif;
+          scroll-behavior: smooth;
+      }
+
+      * {
+          font-family: "Poppins", sans-serif;
+      }
+
+      .brand-green {
+          color: #03733f;
+      }
+
+      .brand-bg-green {
+          background-color: #03733f;
+      }
+
+      .brand-accent-green {
+          color: #0c996f;
+      }
+
+      .brand-bg-accent-green {
+          background-color: #0c996f;
+      }
+
+      .brand-orange {
+          color: #f28f16;
+      }
+
+      .brand-bg-orange {
+          background-color: #f28f16;
+      }
+
+      .brand-gray {
+          color: #d2d9d8;
+      }
+
+      .brand-bg-gray {
+          background-color: #d2d9d8;
+      }
+
+      /* Enhanced Button Styles */
+      .brand-btn {
+          background: linear-gradient(135deg, #f28f16 0%, #ff8c42 100%);
+          color: white;
+          font-weight: 600;
+          font-size: 16px;
+          border-radius: 30px;
+          padding: 14px 28px;
+          transition: all 0.3s ease;
+          box-shadow: 0 4px 15px rgba(242, 143, 22, 0.3);
+          border: none;
+          display: inline-block;
+          text-decoration: none;
+          text-align: center;
+          position: relative;
+          overflow: hidden;
+          text-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+          letter-spacing: 0.5px;
+      }
+
+      .brand-btn::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: -100%;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(90deg,
+                  transparent,
+                  rgba(255, 255, 255, 0.2),
+                  transparent);
+          transition: left 0.5s ease;
+      }
+
+      .brand-btn:hover::before {
+          left: 100%;
+      }
+
+      .brand-btn:hover {
+          background: linear-gradient(135deg, #03733f 0%, #0c996f 100%);
+          color: white;
+          transform: translateY(-3px);
+          box-shadow: 0 8px 25px rgba(3, 115, 63, 0.4);
+      }
+
+      .brand-btn:active {
+          transform: translateY(-1px);
+          box-shadow: 0 4px 15px rgba(3, 115, 63, 0.3);
+      }
+
+      /* Secondary Button Variant */
+      .brand-btn-secondary {
+          background: white;
+          color: #03733f;
+          border: 2px solid #03733f;
+          font-weight: 600;
+          font-size: 16px;
+          border-radius: 30px;
+          padding: 12px 26px;
+          transition: all 0.3s ease;
+          box-shadow: 0 4px 15px rgba(3, 115, 63, 0.15);
+          display: inline-block;
+          text-decoration: none;
+          text-align: center;
+          position: relative;
+          overflow: hidden;
+          letter-spacing: 0.5px;
+      }
+
+      .brand-btn-secondary::before {
+          content: "";
+          position: absolute;
+          top: 0;
+          left: -100%;
+          width: 100%;
+          height: 100%;
+          background: linear-gradient(90deg,
+                  transparent,
+                  rgba(3, 115, 63, 0.1),
+                  transparent);
+          transition: left 0.5s ease;
+      }
+
+      .brand-btn-secondary:hover::before {
+          left: 100%;
+      }
+
+      .brand-btn-secondary:hover {
+          background: #03733f;
+          color: white;
+          transform: translateY(-3px);
+          box-shadow: 0 8px 25px rgba(3, 115, 63, 0.3);
+      }
+
+      .brand-btn-secondary:active {
+          transform: translateY(-1px);
+          box-shadow: 0 4px 15px rgba(3, 115, 63, 0.2);
+      }
+
+      .brand-link {
+          color: #03733f;
+          font-weight: 400;
+          transition: color 0.2s;
+      }
+
+      .brand-link:hover {
+          color: #f28f16;
+      }
+
+      /* Scroll animations */
+      .fade-in {
+          opacity: 0;
+          transform: translateY(30px);
+          transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .fade-in.visible {
+          opacity: 1;
+          transform: translateY(0);
+      }
+
+      .fade-in-left {
+          opacity: 0;
+          transform: translateX(-50px);
+          transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .fade-in-left.visible {
+          opacity: 1;
+          transform: translateX(0);
+      }
+
+      .fade-in-right {
+          opacity: 0;
+          transform: translateX(50px);
+          transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .fade-in-right.visible {
+          opacity: 1;
+          transform: translateX(0);
+      }
+
+      .scale-in {
+          opacity: 0;
+          transform: scale(0.8);
+          transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .scale-in.visible {
+          opacity: 1;
+          transform: scale(1);
+      }
+
+      /* Enhanced card animations */
+      .feature-card {
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          cursor: pointer;
+      }
+
+      .feature-card:hover {
+          transform: translateY(-8px) scale(1.02);
+          box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+      }
+
+      .team-card {
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          cursor: pointer;
+      }
+
+      .team-card:hover {
+          transform: translateY(-5px);
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+      }
+
+             /* Team Member Image Styles */
+       .team-member-image-container {
+           width: 120px;
+           height: 120px;
+           border-radius: 50%;
+           overflow: hidden;
+           box-shadow: 0 8px 25px rgba(3, 115, 63, 0.2);
+           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+           background: linear-gradient(135deg, #03733f, #0c996f);
+           display: flex;
+           align-items: center;
+           justify-content: center;
+       }
+
+      .team-member-image {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+             .team-card:hover .team-member-image-container {
+           transform: scale(1.05);
+           box-shadow: 0 12px 35px rgba(3, 115, 63, 0.3);
+       }
+
+      .team-card:hover .team-member-image {
+          transform: scale(1.1);
+      }
+
+      /* Fallback for missing images */
+      .team-member-image-container:has(img[src*="placeholder"]) {
+          background: linear-gradient(135deg, #03733f, #0c996f);
+      }
+
+      .team-member-image-container:has(img[src*="placeholder"])::before {
+          content: "👤";
+          font-size: 3rem;
+          color: white;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 100%;
+      }
+
+      /* Hero section enhancement */
+      .hero-gradient {
+          background: linear-gradient(135deg,
+                  #03733f 0%,
+                  #0c996f 50%,
+                  #f28f16 100%);
+          background-size: 200% 200%;
+          animation: gradientShift 8s ease infinite;
+      }
+
+      @keyframes gradientShift {
+          0% {
+              background-position: 0% 50%;
+          }
+
+          50% {
+              background-position: 100% 50%;
+          }
+
+          100% {
+              background-position: 0% 50%;
+          }
+      }
+
+      /* Loading animation */
+      .loading {
+          opacity: 0;
+          animation: fadeIn 1s ease-in forwards;
+      }
+
+      @keyframes fadeIn {
+          to {
+              opacity: 1;
+          }
+      }
+
+      /* Staggered animations */
+      .stagger-1 {
+          animation-delay: 0.1s;
+      }
+
+      .stagger-2 {
+          animation-delay: 0.2s;
+      }
+
+      .stagger-3 {
+          animation-delay: 0.3s;
+      }
+
+      .stagger-4 {
+          animation-delay: 0.4s;
+      }
+
+             .bgDesign {
+           background-image: linear-gradient(rgba(2, 46, 26, 0.85),
+                   rgba(12, 103, 76, 0.85)),
+               url("../images/bistro.frontview.png");
+           background-size: 100%;
+           background-repeat: no-repeat;
+           background-position: center;
+       }
+
+       .bgDesign-White {
+           background-image: linear-gradient(rgba(255, 255, 255, 0.507),
+                   rgba(34, 197, 94, 0.85)),
+               url("../images/bistro.interiorview.png");
+           background-size: 100%;
+           background-repeat: no-repeat;
+           background-position: center;
+       }
+
+      /* Enhanced Story Section - User-Friendly Design */
+      .story-content {
+          position: relative;
+          z-index: 1;
+      }
+
+      .story-text-wrapper {
+          position: relative;
+      }
+
+      .story-paragraph {
+          color: #4a5568;
+          font-size: 1.125rem;
+          line-height: 1.7;
+          font-weight: 400;
+          margin-bottom: 1.5rem;
+          transition: color 0.3s ease;
+      }
+
+      .story-paragraph:last-of-type {
+          margin-bottom: 0;
+      }
+
+      .story-paragraph span {
+          position: relative;
+          cursor: pointer;
+      }
+
+      .story-paragraph span::after {
+          content: '';
+          position: absolute;
+          bottom: -2px;
+          left: 0;
+          width: 0;
+          height: 2px;
+          background: linear-gradient(90deg, #03733f, #0c996f);
+          transition: width 0.3s ease;
+          border-radius: 1px;
+      }
+
+      .story-paragraph span:hover::after {
+          width: 100%;
+      }
+
+             .story-highlight {
+           position: relative;
+           background: linear-gradient(135deg, #f7fafc 0%, #edf2f7 100%);
+           box-shadow: 0 2px 8px rgba(3, 115, 63, 0.1);
+           transition: all 0.3s ease;
+       }
+
+       .story-highlight:hover {
+           transform: translateY(-2px);
+           box-shadow: 0 4px 16px rgba(3, 115, 63, 0.15);
+       }
+
+       
+
+      .story-highlight p {
+          color: #2d3748;
+          font-size: 0.875rem;
+          line-height: 1.5;
+          font-weight: 500;
+          margin: 0;
+      }
+
+      .story-highlight span {
+          color: #03733f;
+          font-weight: 600;
+      }
+
+      .story-image-container {
+          position: relative;
+          z-index: 1;
+      }
+
+      .story-image-wrapper {
+          position: relative;
+          overflow: hidden;
+          border-radius: 0.75rem;
+          box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+          transition: all 0.3s ease;
+      }
+
+      .story-image-wrapper:hover {
+          transform: translateY(-8px);
+          box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+      }
+
+      .story-image-wrapper img {
+          transition: transform 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+          filter: brightness(0.95) contrast(1.05);
+      }
+
+      .story-image-wrapper:hover img {
+          transform: scale(1.05);
+          filter: brightness(1.05) contrast(1.1);
+      }
+
+      .story-image-overlay {
+          background: linear-gradient(to top, rgba(0, 0, 0, 0.6) 0%, rgba(0, 0, 0, 0.2) 50%, transparent 100%);
+          transition: opacity 0.5s ease;
+      }
+
+      .story-image-caption {
+          transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .story-image-caption p:first-child {
+          font-size: 0.875rem;
+          font-weight: 600;
+          margin-bottom: 0.25rem;
+          text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+      }
+
+      .story-image-caption p:last-child {
+          font-size: 0.75rem;
+          color: #e2e8f0;
+          text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+      }
+
+      /* Focus states for accessibility */
+      .story-content:focus-within .story-paragraph span {
+          outline: 2px solid #f2bf27;
+          outline-offset: 2px;
+          border-radius: 2px;
+      }
+
+      /* Responsive adjustments for better mobile experience */
+      @media (max-width: 768px) {
+          .story-paragraph {
+              font-size: 1rem;
+              line-height: 1.6;
+              margin-bottom: 1.25rem;
+          }
+          
+          .story-highlight {
+              margin-top: 1.5rem;
+              padding: 0.75rem;
+          }
+          
+          .story-highlight p {
+              font-size: 0.8125rem;
+          }
+          
+          .story-image-wrapper {
+              margin-top: 1rem;
+          }
+          
+          .story-image-wrapper img {
+              height: 60vh;
+              min-height: 300px;
+          }
+      }
+
+                     /* High contrast mode support */
+        @media (prefers-contrast: high) {
+            .story-paragraph {
+                color: #1a202c;
+            }
+            
+            .story-highlight {
+                background: #f7fafc;
+            }
+            
+            .story-highlight p {
+                color: #1a202c;
+            }
+            
+            .story-highlight span {
+                color: #2d3748;
+            }
+        }
+
+       /* Enhanced Mission Cards - User-Friendly Design */
+       .mission-card {
+           transform: translateY(0);
+           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+           position: relative;
+           background: #ffffff;
+           border: 1px solid #e2e8f0;
+           overflow: hidden;
+           text-align: center;
+       }
+
+       .mission-card:hover {
+           transform: translateY(-6px);
+           box-shadow: 0 16px 32px rgba(3, 115, 63, 0.12);
+           border-color: #cbd5e0;
+       }
+
+       .mission-card::before {
+           content: '';
+           position: absolute;
+           top: 0;
+           left: 0;
+           right: 0;
+           bottom: 0;
+           background: linear-gradient(135deg, rgba(242, 191, 39, 0.03), rgba(242, 143, 22, 0.03));
+           opacity: 0;
+           transition: opacity 0.3s ease;
+           border-radius: 0.75rem;
+           pointer-events: none;
+       }
+
+       .mission-card:hover::before {
+           opacity: 1;
+       }
+
+       .mission-icon-wrapper {
+           width: 80px;
+           height: 80px;
+           display: flex;
+           align-items: center;
+           justify-content: center;
+           position: relative;
+           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+           background: #f7fafc;
+           border-radius: 50%;
+           border: 2px solid #e2e8f0;
+           margin: 0 auto;
+       }
+
+       .mission-card:hover .mission-icon-wrapper {
+           transform: scale(1.1);
+           background: #03733f;
+           border-color: #03733f;
+           box-shadow: 0 6px 20px rgba(3, 115, 63, 0.25);
+       }
+
+       .mission-icon {
+           transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+           color: #03733f;
+       }
+
+       .mission-card:hover .mission-icon {
+           color: #ffffff;
+       }
+
+       .mission-card h3 {
+           color: #035931;
+           font-weight: 600;
+           font-size: 1.125rem;
+           line-height: 1.4;
+           margin-bottom: 0.75rem;
+           transition: color 0.3s ease;
+       }
+
+       .mission-card:hover h3 {
+           color: #03733f;
+       }
+
+       .mission-card p {
+           color: #4a5568;
+           font-size: 0.875rem;
+           line-height: 1.6;
+           font-weight: 400;
+           margin: 0;
+       }
+
+       /* Focus states for accessibility */
+       .mission-card:focus-within {
+           outline: 2px solid #f2bf27;
+           outline-offset: 2px;
+       }
+
+       /* Responsive adjustments for better mobile experience */
+       @media (max-width: 768px) {
+           .mission-card {
+               padding: 1.25rem !important;
+               margin-bottom: 1rem;
+           }
+           
+           .mission-icon-wrapper {
+               width: 70px;
+               height: 70px;
+               margin-bottom: 1rem;
+           }
+           
+           .mission-card h3 {
+               font-size: 1rem !important;
+               margin-bottom: 0.5rem;
+           }
+           
+           .mission-card p {
+               font-size: 0.8125rem;
+               line-height: 1.5;
+           }
+       }
+
+       /* High contrast mode support for mission cards */
+       @media (prefers-contrast: high) {
+           .mission-card {
+               border: 2px solid #2d3748;
+           }
+           
+           .mission-icon-wrapper {
+               border: 2px solid #2d3748;
+               background: #f7fafc;
+           }
+           
+           .mission-card h3 {
+               color: #1a202c;
+           }
+           
+           .mission-card p {
+               color: #2d3748;
+           }
+       }

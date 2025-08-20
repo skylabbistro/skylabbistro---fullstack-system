@@ -1,0 +1,303 @@
+/* Responsive Customers Table */
+.dashboard-content {
+    padding: 16px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(3, 115, 63, 0.07);
+    margin-top: 18px;
+    padding: 0 0 24px 0;
+    overflow-x: auto;
+}
+
+.card-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #035931;
+    padding: 24px 24px 0 24px;
+}
+
+.menu-table-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 0 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9fafb;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 14px 12px;
+    text-align: left;
+}
+
+th {
+    background: #F2BF27;
+    color: #035931;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-bottom: 2px solid #D2D9D8;
+}
+
+tr {
+    transition: background 0.18s;
+}
+
+tr:hover {
+    background: #f2f7f5;
+}
+
+td {
+    font-size: 1rem;
+    color: #222;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #03733F;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 0.98rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+    box-shadow: 0 2px 8px rgba(3, 115, 63, 0.07);
+}
+
+.btn ion-icon {
+    font-size: 1.1em;
+}
+
+.btn:hover {
+    background: #F28F16;
+    color: #fff;
+}
+
+.btn.btn-danger {
+    background: #DC3545;
+}
+
+.btn.btn-danger:hover {
+    background: #b91c1c;
+}
+
+/* Styles for customers.php (copied from menu_items.css for consistency) */
+.menu-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(3, 115, 63, 0.07);
+    margin-top: 18px;
+    padding: 0 0 24px 0;
+    overflow-x: auto;
+}
+
+.menu-card .card-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #035931;
+    padding: 24px 24px 0 24px;
+}
+
+.menu-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 18px 0 0 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f9fafb;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.menu-table th,
+.menu-table td {
+    padding: 14px 12px;
+    text-align: left;
+}
+
+.menu-table th {
+    background: #F2BF27;
+    color: #035931;
+    font-weight: 600;
+    font-size: 1.05rem;
+    border-bottom: 2px solid #D2D9D8;
+}
+
+.menu-table tr {
+    transition: background 0.18s;
+}
+
+.menu-table tr:hover {
+    background: #f2f7f5;
+}
+
+.menu-table td {
+    font-size: 1rem;
+    color: #222;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.menu-table td .menu-btn {
+    margin-right: 6px;
+}
+
+.menu-table .text-center {
+    text-align: center;
+    color: #888;
+}
+
+.menu-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: #03733F;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 7px 16px;
+    font-size: 0.98rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.18s, color 0.18s, box-shadow 0.18s;
+    box-shadow: 0 2px 8px rgba(3, 115, 63, 0.07);
+}
+
+.menu-btn ion-icon {
+    font-size: 1.1em;
+}
+
+.menu-btn:hover {
+    background: #F28F16;
+    color: #fff;
+}
+
+.menu-btn.btn-danger {
+    background: #DC3545;
+}
+
+.menu-btn.btn-danger:hover {
+    background: #b91c1c;
+}
+
+.add-menu-btn {
+    margin-top: 20px;
+    background: #F2BF27;
+    color: #035931;
+    font-weight: 600;
+    border-radius: 20px;
+    padding: 10px 28px;
+    font-size: 1.05rem;
+    box-shadow: 0 2px 8px rgba(242, 191, 39, 0.09);
+    transition: background 0.18s, color 0.18s;
+}
+
+.add-menu-btn:hover {
+    background: #F28F16;
+    color: #fff;
+}
+
+.menu-table-wrapper {
+    padding-left: 32px;
+    padding-right: 32px;
+}
+
+@media (max-width: 700px) {
+
+    .menu-card,
+    .dashboard-content {
+        padding: 0 2vw;
+    }
+
+    .menu-table th,
+    .menu-table td {
+        padding: 10px 6px;
+        font-size: 0.97rem;
+    }
+
+    .menu-card .card-title {
+        font-size: 1.1rem;
+        padding: 18px 8px 0 8px;
+    }
+
+    .menu-table-wrapper {
+        padding-left: 4vw;
+        padding-right: 4vw;
+    }
+}
+
+/* Modal base styling (shared) */
+.modal {
+	display: none;
+	position: fixed;
+	inset: 0;
+	background: rgba(0,0,0,0.4);
+	align-items: center;
+	justify-content: center;
+	z-index: 1000;
+}
+.modal .modal-content {
+	background: #fff;
+	border-radius: 14px;
+	padding: 20px 20px 16px 20px;
+	margin: 24px 16px; /* top/bottom margin inside viewport */
+	box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+	width: 100%;
+	max-width: 560px;
+	position: relative;
+}
+.customer-header {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+	margin-bottom: 12px;
+}
+
+.customer-avatar {
+	width: 40px;
+	height: 40px;
+	border-radius: 50%;
+	object-fit: cover;
+	border: 2px solid #D2D9D8;
+	background: #fff;
+}
+.customer-name {
+	font-size: 1.25rem;
+	font-weight: 600;
+	color: #035931;
+}
+.customer-meta {
+	margin-top: 6px;
+	color: #555;
+}
+.detail-grid {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 10px 16px;
+	margin-top: 12px;
+}
+.detail-grid .label { color: #035931; font-weight: 600; font-size: .92rem; }
+.detail-grid .value { color: #222; font-size: .98rem; }
+
+/* Login history modal specific tweaks */
+#loginHistoryModal .modal-content {
+	max-width: 860px;
+}
+#loginHistoryBody {
+	max-height: 70vh;
+	overflow-y: auto;
+	padding-right: 4px; /* space for scrollbar */
+}

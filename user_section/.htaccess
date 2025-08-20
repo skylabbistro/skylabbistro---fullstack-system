@@ -1,0 +1,22 @@
+# User Section .htaccess
+# Enable .htaccess processing
+Options +FollowSymLinks
+
+# Enable mod_rewrite
+RewriteEngine On
+
+# 404 Error Handling for user section
+ErrorDocument 404 /mini_hotel/view/404_error_fallback.php
+ErrorDocument 500 /mini_hotel/view/404_error_fallback.php
+
+# Force 404 error handling for non-existent files in user section
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ /mini_hotel/view/404_error_fallback.php [L,QSA]
+
+# Security: Prevent direct access to PHP files if needed
+# Uncomment the lines below if you want to restrict direct access
+# <Files "*.php">
+#     Order allow,deny
+#     Allow from all
+# </Files>

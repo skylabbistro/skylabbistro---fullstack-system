@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, rgba(3, 89, 49, 0.9), rgba(12, 153, 111, 0.9)), url('../images/bistro Banner.png');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    width: 800px;
+    height: 500px;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+    opacity: 0;
+    transform: translateY(40px) scale(0.97);
+    animation: appearAnimation 1.3s ease forwards;
+}
+
+@keyframes appearAnimation {
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+.left-panel {
+    width: 50%;
+    background-color: #035931;
+    color: white;
+    padding: 40px;
+    position: relative;
+    /* Replace the background image URL with the building image */
+    background-image: linear-gradient(rgba(3, 89, 49, 0.85), rgba(3, 89, 49, 0.85)), url('../images/building.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.title1 {
+    font-size: 3.5rem;
+    font-weight: bold;
+    margin-top: 30px;
+    line-height: 1.1;
+}
+
+.title2 {
+    font-size: 1.5rem;
+}
+
+.subtitle {
+    margin-top: 20px;
+    font-size: 0.9rem;
+    opacity: 0.8;
+    line-height: 1.5;
+}
+
+.right-panel {
+    width: 50%;
+    background-color: #D2D9D8;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.top-actions {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+}
+
+.back-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #035931;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back-home:hover {
+    color: #F28F16;
+    text-decoration: underline;
+}
+
+.login-header {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #035931;
+}
+
+.account-info {
+    color: #014e0b;
+    font-size: 0.9rem;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 10px 5px;
+    border: none;
+    border-bottom: 1px solid #03733F;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s;
+    background-color: transparent;
+}
+
+.input-field:focus {
+    border-color: #F28F16;
+}
+
+.remember-forgot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    font-size: 0.85rem;
+}
+
+.remember {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.forgot {
+    color: rgb(3, 115, 63);
+    text-decoration: none;
+}
+
+/* Add this to your existing loginpage.css file */
+
+.login-btn {
+    background-color: rgb(3, 115, 63);
+    color: #f2f8f5;
+    border: none;
+    padding: 12px 40px;
+    border-radius: 30px;
+    font-size: 1rem;
+    cursor: pointer;
+    display: block;
+    font-weight: 500;
+    width: 100%;
+
+    /* New animation properties */
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all .2s;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+
+    /* Add the entrance animation */
+    animation: moveInBottom 1s ease-out;
+    animation-fill-mode: backwards;
+}
+
+/* Hover effect */
+.login-btn:hover {
+    background-color: #F28F16;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Active/Click effect */
+.login-btn:active {
+    transform: translateY(-1px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Pseudo-element for the scaling effect */
+.login-btn::after {
+    content: "";
+    display: inline-block;
+    height: 100%;
+    width: 100%;
+    border-radius: 30px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    transition: all .4s;
+    background-color: rgb(3, 115, 63);
+}
+
+/* Hover effect for the pseudo-element */
+.login-btn:hover::after {
+    transform: scaleX(1.4) scaleY(1.6);
+    opacity: 0;
+}
+
+/* Entrance animation keyframes */
+@keyframes moveInBottom {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0px);
+    }
+}
+
+.account-info a {
+    color: #F28F16;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.account-info a:hover {
+    text-decoration: underline;
+}
+
+.password-container {
+    position: relative;
+}
+
+.password-toggle {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #03733F;
+}
+
+.password-toggle:hover {
+    color: #F28F16;
+}
+
+a {
+    color: #052501;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+/* Add to your existing CSS */
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.message-container {
+    margin-bottom: 15px;
+}
+
+.error-message {
+    color: red;
+    padding: 10px;
+    background-color: rgba(255, 0, 0, 0.1);
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.success-message {
+    color: green;
+    padding: 10px;
+    background-color: rgba(0, 128, 0, 0.1);
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.button-container {
+    margin-top: auto;
+    padding-bottom: 20px;
+}
